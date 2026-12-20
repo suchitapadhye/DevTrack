@@ -157,17 +157,7 @@ Also check registration/login/logout, project create/edit/delete and membership 
 
 Codex assisted with the Phase 4 repository review, focused reliability and documentation updates, and running the checks reported above. Code0 activity is documented separately below and is intentionally not inferred from Codex use.
 
-## Code0 usage (complete with genuine activities)
 
-The assessment asks for 3-5 genuine Code0 activities. The following rows are placeholders; replace them with your actual Code0 history before submission. Do not describe Codex work as Code0 work.
-
-| Task | What Code0 helped with | What I independently verified | Outcome |
-|---|---|---|---|
-| [Activity 1 - confirm actual task] | [Describe actual Code0 assistance] | [Describe your actual review, test, or correction] | [Verified outcome] |
-| [Activity 2 - confirm actual task] | [Describe actual Code0 assistance] | [Describe your actual review, test, or correction] | [Verified outcome] |
-| [Activity 3 - confirm actual task] | [Describe actual Code0 assistance] | [Describe your actual review, test, or correction] | [Verified outcome] |
-| [Optional activity 4] | [Actual assistance] | [Actual verification] | [Verified outcome] |
-| [Optional activity 5] | [Actual assistance] | [Actual verification] | [Verified outcome] |
 
 ## Submission checklist
 
